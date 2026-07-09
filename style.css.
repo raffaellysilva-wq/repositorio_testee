@@ -1,0 +1,167 @@
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fbf7f5;
+    color: #4a4a4a;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    border-bottom: 1px solid #f0e4df;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #d4a373;
+    letter-spacing: 1px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #6c757d;
+    margin-left: 20px;
+    transition: color 0.3s;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #d4a373;
+}
+
+/* Banner Principal */
+.banner {
+    background: linear-gradient(rgba(255, 241, 235, 0.6), rgba(255, 211, 211, 0.6)), 
+                url('https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=1200') no-repeat center/cover;
+    height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.banner-text h1 {
+    font-size: 42px;
+    color: #3d3431;
+    margin-bottom: 10px;
+}
+
+.banner-text p {
+    font-size: 18px;
+    color: #685955;
+}
+
+/* Grid de Posts */
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #3d3431;
+    position: relative;
+}
+
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.post-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+}
+
+.post-card:hover {
+    transform: translateY(-5px);
+}
+
+.post-img {
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+}
+
+.post-content {
+    padding: 20px;
+}
+
+.category {
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #d4a373;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.post-content h3 {
+    margin: 10px 0;
+    color: #3d3431;
+}
+
+.post-content p {
+    font-size: 14px;
+    color: #777;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Rodapé do Card e Botão Curtir */
+.post-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.read-more {
+    color: #d4a373;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.like-btn {
+    background: #fff5f5;
+    border: 1px solid #ffe3e3;
+    padding: 6px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.2s;
+}
+
+.like-btn.liked {
+    background-color: #ffe3e3;
+    transform: scale(1.05);
+}
+
+/* Rodapé */
+footer {
+    background-color: #3d3431;
+    color: #fbf7f5;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 14px;
+}
